@@ -1,30 +1,30 @@
 {
   "vpn": {
-    "version": "1.5.13",
-    "version_code": 47,
-    "version_name": "1.5.13",
+    "version": "1.5.18",
+    "version_code": 52,
+    "version_name": "1.5.18",
     "url": "http://147.45.218.238:39321/apk/Icebreaker.apk",
     "apk_url": "http://147.45.218.238:39321/apk/Icebreaker.apk",
-    "sha256": "c8680403dd47bd9620acd3aa5cbe914854f96e79efd2b55cf6a7b8eef99de01e",
-    "file_size": 20254330,
-    "mandatory": true,
-    "force_update": false,
-    "changelog": "v1.5.13: вторая локация — США (Нью-Джерси). На главном экране появился переключатель «Локация»: Нидерланды / США. Доступ к США включается персонально в панели администратора; у остальных кнопка показывает «в разработке». Нидерланды остаются основным узлом, ключи и QR не меняются.",
-    "mirror_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.13/Icebreaker.apk",
-    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.13/Icebreaker.apk"
-  },
-  "pc": {
-    "version": "2.1.0",
-    "version_code": 21,
-    "version_name": "2.1.0",
-    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.9/Icebreaker_Setup.exe",
-    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.9/Icebreaker_Setup.exe",
-    "sha256": "19c3922284bbed2ec707a09ca4af2f7c983e697a2d94759b4e5799cbd6ce0ceb",
-    "file_size": 72773632,
+    "sha256": "8de3bdb5b3114bd5be3f54d1d1cf48076d36f2f921a09b367365299dab17454b",
+    "file_size": 23162524,
     "mandatory": false,
     "force_update": false,
-    "changelog": "v2.1.0 (16.11.2026): из установщика удалены встроенные ключи доступа; профиль добавляется своим QR-кодом. AWG 3.1, сервер Amsterdam (147.45.218.238:40456).",
-    "mirror_url": "http://147.45.218.238:39321/apk/Icebreaker_Setup.exe",
-    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.9/Icebreaker_Setup.exe"
+    "changelog": "v1.5.18: исправлена работа VPN в фоне на HyperOS (активный foreground-сервис + защита при смахивании), добавлен настоящий Турбо-режим на Hysteria 2 (QUIC + Salamander) для Нидерландов и США, умный режим «Авто» (AmneziaWG на хорошей сети и автопереход на Hysteria 2 при потерях), закрыта утечка IPv6, снижен расход батареи.",
+    "mirror_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.18/Icebreaker.apk",
+    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.18/Icebreaker.apk"
+  },
+  "pc": {
+    "version": "2.2.0",
+    "version_code": 22,
+    "version_name": "2.2.0",
+    "url": "http://147.45.218.238:39321/apk/Icebreaker_Setup.exe",
+    "apk_url": "http://147.45.218.238:39321/apk/Icebreaker_Setup.exe",
+    "sha256": "fd6487643c66614369e18d98a1b204c3ac9bf8cf045ec0bd4136d5be08fdaf51",
+    "file_size": 72783872,
+    "mandatory": false,
+    "force_update": false,
+    "changelog": "v2.2.0: настоящий Турбо-режим на Hysteria 2 (Salamander через sing-box 1.14) и умный режим «Авто» для Нидерландов и США, встроенная проверка обновлений ПК, исправление замера пинга, экспорта QR без IPv6 и напоминание о привязке Telegram-бота.",
+    "mirror_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.18/Icebreaker_Setup.exe",
+    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.18/Icebreaker_Setup.exe"
   }
 }
