@@ -1,30 +1,30 @@
 {
   "vpn": {
-    "version": "1.5.20",
-    "version_code": 54,
-    "version_name": "1.5.20",
-    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.20/Icebreaker.apk",
-    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.20/Icebreaker.apk",
-    "sha256": "12a07d128114a254116773828a642da20733f98ef4c2249c6ae8593b55c48801",
-    "file_size": 23163879,
+    "version": "1.5.21",
+    "version_code": 55,
+    "version_name": "1.5.21",
+    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker.apk",
+    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker.apk",
+    "sha256": "2a8faaf33a5a7e83e3b7676a0f4a7fcd119716b69259e2df49dffcece2de8775",
+    "file_size": 23164498,
     "mandatory": false,
     "force_update": false,
-    "changelog": "v1.5.20: при попытке подключения к заблокированному адресу Нидерландов выводится уведомление «Адрес заблокирован, но ведутся работы по восстановлению», резервный API через США (94.141.98.132 и 45.138.24.41) и автопереключение на США.",
-    "mirror_url": "http://94.141.98.132:39321/apk/Icebreaker.apk",
-    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.20/Icebreaker.apk"
+    "changelog": "v1.5.21: переход API на защищённый HTTPS-домен (cdn.staticedge.party) с резервными узлами, добавлен каскадный режим «Нидерланды · через США» для обхода блокировки прямого NL IP.",
+    "mirror_url": "https://cdn.staticedge.party/apk/Icebreaker.apk",
+    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker.apk"
   },
   "pc": {
-    "version": "2.2.2",
-    "version_code": 24,
-    "version_name": "2.2.2",
-    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.20/Icebreaker_Setup.exe",
-    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.20/Icebreaker_Setup.exe",
-    "sha256": "134f059e10fcbef32cb3832774c6736990a4e5dc9775a698dc0332b7876d4972",
-    "file_size": 72785408,
+    "version": "2.2.3",
+    "version_code": 25,
+    "version_name": "2.2.3",
+    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker_Setup.exe",
+    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker_Setup.exe",
+    "sha256": "1baf6b3178028942ee268a9196589a7c32a24bd7b130e55c463ecbf51e4ff483",
+    "file_size": 72786432,
     "mandatory": false,
     "force_update": false,
-    "changelog": "v2.2.2: при подключении к заблокированному адресу Нидерландов выводится сообщение «Адрес заблокирован, но ведутся работы по восстановлению», резервный API через США (94.141.98.132 и 45.138.24.41) и замена личного US IP на 45.138.24.41.",
-    "mirror_url": "http://94.141.98.132:39321/apk/Icebreaker_Setup.exe",
-    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.20/Icebreaker_Setup.exe"
+    "changelog": "v2.2.3: переход API на защищённый HTTPS-домен (cdn.staticedge.party), исправлен выбор шлюза при наличии Radmin VPN, добавлена проверка сквозного отклика AmneziaWG и каскадный режим «NL (через США)».",
+    "mirror_url": "https://cdn.staticedge.party/apk/Icebreaker_Setup.exe",
+    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker_Setup.exe"
   }
 }
