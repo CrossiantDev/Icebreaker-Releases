@@ -1,17 +1,17 @@
 {
   "vpn": {
-    "version": "1.5.21",
-    "version_code": 55,
-    "version_name": "1.5.21",
-    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker.apk",
-    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker.apk",
-    "sha256": "2a8faaf33a5a7e83e3b7676a0f4a7fcd119716b69259e2df49dffcece2de8775",
-    "file_size": 23164498,
+    "version": "1.5.22",
+    "version_code": 56,
+    "version_name": "1.5.22",
+    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.22/Icebreaker.apk",
+    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.22/Icebreaker.apk",
+    "sha256": "673cd6f1204079c1dadb84eabd0cb699164c93d9f84131ba25c81658bb49e364",
+    "file_size": 23164470,
     "mandatory": false,
     "force_update": false,
-    "changelog": "v1.5.21: переход API на защищённый HTTPS-домен (cdn.staticedge.party) с резервными узлами, добавлен каскадный режим «Нидерланды · через США» для обхода блокировки прямого NL IP.",
+    "changelog": "v1.5.22: исправлена ошибка «node is not defined» при переключении на США и синхронизации конфигурации.",
     "mirror_url": "https://cdn.staticedge.party/apk/Icebreaker.apk",
-    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker.apk"
+    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.22/Icebreaker.apk"
   },
   "pc": {
     "version": "2.2.3",
