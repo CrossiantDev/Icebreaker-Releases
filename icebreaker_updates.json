@@ -2,7 +2,7 @@
     "vpn":  {
                 "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker.apk",
                 "mandatory":  false,
-                "changelog":  "v1.5.24: в списке локаций оставлены только Нидерланды (через московский каскад) и США.",
+                "changelog":  "v1.5.24: РІ СЃРїРёСЃРєРµ Р»РѕРєР°С†РёР№ РѕСЃС‚Р°РІР»РµРЅС‹ С‚РѕР»СЊРєРѕ РќРёРґРµСЂР»Р°РЅРґС‹ (С‡РµСЂРµР· РјРѕСЃРєРѕРІСЃРєРёР№ РєР°СЃРєР°Рґ) Рё РЎРЁРђ.",
                 "version_code":  58,
                 "version":  "1.5.24",
                 "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker.apk",
@@ -16,13 +16,13 @@
     "pc":  {
                "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker_Setup.exe",
                "mandatory":  false,
-               "changelog":  "v2.2.6: добавлена кнопка «Обновить» в шапку окна, в выборе локаций оставлены только Нидерланды (через московский каскад) и США.",
+               "changelog":  "v2.2.6: РґРѕР±Р°РІР»РµРЅР° РєРЅРѕРїРєР° В«РћР±РЅРѕРІРёС‚СЊВ» РІ С€Р°РїРєСѓ РѕРєРЅР°, РІ РІС‹Р±РѕСЂРµ Р»РѕРєР°С†РёР№ РѕСЃС‚Р°РІР»РµРЅС‹ С‚РѕР»СЊРєРѕ РќРёРґРµСЂР»Р°РЅРґС‹ (С‡РµСЂРµР· РјРѕСЃРєРѕРІСЃРєРёР№ РєР°СЃРєР°Рґ) Рё РЎРЁРђ.",
                "version_code":  28,
                "version":  "2.2.6",
                "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker_Setup.exe",
                "github_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker_Setup.exe",
                "file_size":  72786432,
-               "sha256":  "5bbf2ddbe3dd00bba297da686e7e32f65a87f10d59307dd25b5346852a7440ec",
+               "sha256":  "d6041ff65933c73c57b144801eca962f159d7bca9e67ce47f5439072b3f99235",
                "apk_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker_Setup.exe",
                "version_name":  "2.2.6",
                "force_update":  false
