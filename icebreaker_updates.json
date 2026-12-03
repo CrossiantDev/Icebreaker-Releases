@@ -1,30 +1,30 @@
 {
-  "vpn": {
-    "version": "1.5.22",
-    "version_code": 56,
-    "version_name": "1.5.22",
-    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.22/Icebreaker.apk",
-    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.22/Icebreaker.apk",
-    "sha256": "673cd6f1204079c1dadb84eabd0cb699164c93d9f84131ba25c81658bb49e364",
-    "file_size": 23164470,
-    "mandatory": false,
-    "force_update": false,
-    "changelog": "v1.5.22: исправлена ошибка «node is not defined» при переключении на США и синхронизации конфигурации.",
-    "mirror_url": "https://cdn.staticedge.party/apk/Icebreaker.apk",
-    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.22/Icebreaker.apk"
-  },
-  "pc": {
-    "version": "2.2.3",
-    "version_code": 25,
-    "version_name": "2.2.3",
-    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker_Setup.exe",
-    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker_Setup.exe",
-    "sha256": "1baf6b3178028942ee268a9196589a7c32a24bd7b130e55c463ecbf51e4ff483",
-    "file_size": 72786432,
-    "mandatory": false,
-    "force_update": false,
-    "changelog": "v2.2.3: переход API на защищённый HTTPS-домен (cdn.staticedge.party), исправлен выбор шлюза при наличии Radmin VPN, добавлена проверка сквозного отклика AmneziaWG и каскадный режим «NL (через США)».",
-    "mirror_url": "https://cdn.staticedge.party/apk/Icebreaker_Setup.exe",
-    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.21/Icebreaker_Setup.exe"
-  }
+    "vpn":  {
+                "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.23/Icebreaker.apk",
+                "mandatory":  false,
+                "changelog":  "v1.5.23: трафик Нидерландов и США переведён на московский каскад (82.115.222.184), API переведён полностью на HTTPS (cdn/ru/edge.staticedge.party) без открытых портов.",
+                "version_code":  57,
+                "version":  "1.5.23",
+                "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker.apk",
+                "github_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.23/Icebreaker.apk",
+                "file_size":  23164282,
+                "sha256":  "912766c5230282022fccad4d00f48055539df58ba345cd6f4011c5988747fde0",
+                "apk_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.23/Icebreaker.apk",
+                "version_name":  "1.5.23",
+                "force_update":  false
+            },
+    "pc":  {
+               "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.23/Icebreaker_Setup.exe",
+               "mandatory":  false,
+               "changelog":  "v2.2.4: переход на московский каскад для NL и США, HTTPS-only API (cdn/ru/edge.staticedge.party), исправлен баг 64-bit ctypes при остановке службы AmneziaWG (ERR_NETWORK_ACCESS_DENIED) и убраны лишние окна ошибок.",
+               "version_code":  26,
+               "version":  "2.2.4",
+               "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker_Setup.exe",
+               "github_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.23/Icebreaker_Setup.exe",
+               "file_size":  72786432,
+               "sha256":  "cc77e92b3fc81bc726662df06c45acec79b78279fced94a0ccd5583e1c669004",
+               "apk_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.23/Icebreaker_Setup.exe",
+               "version_name":  "2.2.4",
+               "force_update":  false
+           }
 }
