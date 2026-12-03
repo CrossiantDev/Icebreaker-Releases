@@ -1,8 +1,8 @@
 {
     "vpn":  {
                 "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker.apk",
-                "mandatory":  false,
-                "changelog":  "v1.5.24: РІ СЃРїРёСЃРєРµ Р»РѕРєР°С†РёР№ РѕСЃС‚Р°РІР»РµРЅС‹ С‚РѕР»СЊРєРѕ РќРёРґРµСЂР»Р°РЅРґС‹ (С‡РµСЂРµР· РјРѕСЃРєРѕРІСЃРєРёР№ РєР°СЃРєР°Рґ) Рё РЎРЁРђ.",
+                "mandatory":  true,
+                "changelog":  "v1.5.24: Р Р† РЎРѓР С—Р С‘РЎРѓР С”Р Вµ Р В»Р С•Р С”Р В°РЎвЂ Р С‘Р в„– Р С•РЎРѓРЎвЂљР В°Р Р†Р В»Р ВµР Р…РЎвЂ№ РЎвЂљР С•Р В»РЎРЉР С”Р С• Р СњР С‘Р Т‘Р ВµРЎР‚Р В»Р В°Р Р…Р Т‘РЎвЂ№ (РЎвЂЎР ВµРЎР‚Р ВµР В· Р СР С•РЎРѓР С”Р С•Р Р†РЎРѓР С”Р С‘Р в„– Р С”Р В°РЎРѓР С”Р В°Р Т‘) Р С‘ Р РЋР РЃР С’.",
                 "version_code":  58,
                 "version":  "1.5.24",
                 "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker.apk",
@@ -11,12 +11,12 @@
                 "sha256":  "72bca01a76ec08b5f3213c54896e76997b23f86621bc28ed66db05971afcb6f0",
                 "apk_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker.apk",
                 "version_name":  "1.5.24",
-                "force_update":  false
+                "force_update":  true
             },
     "pc":  {
                "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker_Setup.exe",
-               "mandatory":  false,
-               "changelog":  "v2.2.6: РґРѕР±Р°РІР»РµРЅР° РєРЅРѕРїРєР° В«РћР±РЅРѕРІРёС‚СЊВ» РІ С€Р°РїРєСѓ РѕРєРЅР°, РІ РІС‹Р±РѕСЂРµ Р»РѕРєР°С†РёР№ РѕСЃС‚Р°РІР»РµРЅС‹ С‚РѕР»СЊРєРѕ РќРёРґРµСЂР»Р°РЅРґС‹ (С‡РµСЂРµР· РјРѕСЃРєРѕРІСЃРєРёР№ РєР°СЃРєР°Рґ) Рё РЎРЁРђ.",
+               "mandatory":  true,
+               "changelog":  "v2.2.6: Р Т‘Р С•Р В±Р В°Р Р†Р В»Р ВµР Р…Р В° Р С”Р Р…Р С•Р С—Р С”Р В° Р’В«Р С›Р В±Р Р…Р С•Р Р†Р С‘РЎвЂљРЎРЉР’В» Р Р† РЎв‚¬Р В°Р С—Р С”РЎС“ Р С•Р С”Р Р…Р В°, Р Р† Р Р†РЎвЂ№Р В±Р С•РЎР‚Р Вµ Р В»Р С•Р С”Р В°РЎвЂ Р С‘Р в„– Р С•РЎРѓРЎвЂљР В°Р Р†Р В»Р ВµР Р…РЎвЂ№ РЎвЂљР С•Р В»РЎРЉР С”Р С• Р СњР С‘Р Т‘Р ВµРЎР‚Р В»Р В°Р Р…Р Т‘РЎвЂ№ (РЎвЂЎР ВµРЎР‚Р ВµР В· Р СР С•РЎРѓР С”Р С•Р Р†РЎРѓР С”Р С‘Р в„– Р С”Р В°РЎРѓР С”Р В°Р Т‘) Р С‘ Р РЋР РЃР С’.",
                "version_code":  28,
                "version":  "2.2.6",
                "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker_Setup.exe",
@@ -25,6 +25,6 @@
                "sha256":  "d6041ff65933c73c57b144801eca962f159d7bca9e67ce47f5439072b3f99235",
                "apk_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker_Setup.exe",
                "version_name":  "2.2.6",
-               "force_update":  false
+               "force_update":  true
            }
 }
