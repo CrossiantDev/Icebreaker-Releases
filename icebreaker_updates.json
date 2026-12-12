@@ -2,7 +2,7 @@
     "vpn":  {
                 "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker.apk",
                 "mandatory":  true,
-                "changelog":  "v1.5.24: Р Р† РЎРѓР С—Р С‘РЎРѓР С”Р Вµ Р В»Р С•Р С”Р В°РЎвЂ Р С‘Р в„– Р С•РЎРѓРЎвЂљР В°Р Р†Р В»Р ВµР Р…РЎвЂ№ РЎвЂљР С•Р В»РЎРЉР С”Р С• Р СњР С‘Р Т‘Р ВµРЎР‚Р В»Р В°Р Р…Р Т‘РЎвЂ№ (РЎвЂЎР ВµРЎР‚Р ВµР В· Р СР С•РЎРѓР С”Р С•Р Р†РЎРѓР С”Р С‘Р в„– Р С”Р В°РЎРѓР С”Р В°Р Т‘) Р С‘ Р РЋР РЃР С’.",
+                "changelog":  "v1.5.24: Р В Р вЂ  Р РЋР С“Р В РЎвЂ”Р В РЎвЂР РЋР С“Р В РЎвЂќР В Р’Вµ Р В Р’В»Р В РЎвЂўР В РЎвЂќР В Р’В°Р РЋРІР‚В Р В РЎвЂР В РІвЂћвЂ“ Р В РЎвЂўР РЋР С“Р РЋРІР‚С™Р В Р’В°Р В Р вЂ Р В Р’В»Р В Р’ВµР В Р вЂ¦Р РЋРІР‚в„– Р РЋРІР‚С™Р В РЎвЂўР В Р’В»Р РЋР Р‰Р В РЎвЂќР В РЎвЂў Р В РЎСљР В РЎвЂР В РўвЂР В Р’ВµР РЋР вЂљР В Р’В»Р В Р’В°Р В Р вЂ¦Р В РўвЂР РЋРІР‚в„– (Р РЋРІР‚РЋР В Р’ВµР РЋР вЂљР В Р’ВµР В Р’В· Р В РЎВР В РЎвЂўР РЋР С“Р В РЎвЂќР В РЎвЂўР В Р вЂ Р РЋР С“Р В РЎвЂќР В РЎвЂР В РІвЂћвЂ“ Р В РЎвЂќР В Р’В°Р РЋР С“Р В РЎвЂќР В Р’В°Р В РўвЂ) Р В РЎвЂ Р В Р Р‹Р В Р РѓР В РЎвЂ™.",
                 "version_code":  58,
                 "version":  "1.5.24",
                 "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker.apk",
@@ -16,15 +16,15 @@
     "pc":  {
                "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker_Setup.exe",
                "mandatory":  true,
-               "changelog":  "v2.2.6: Р Т‘Р С•Р В±Р В°Р Р†Р В»Р ВµР Р…Р В° Р С”Р Р…Р С•Р С—Р С”Р В° Р’В«Р С›Р В±Р Р…Р С•Р Р†Р С‘РЎвЂљРЎРЉР’В» Р Р† РЎв‚¬Р В°Р С—Р С”РЎС“ Р С•Р С”Р Р…Р В°, Р Р† Р Р†РЎвЂ№Р В±Р С•РЎР‚Р Вµ Р В»Р С•Р С”Р В°РЎвЂ Р С‘Р в„– Р С•РЎРѓРЎвЂљР В°Р Р†Р В»Р ВµР Р…РЎвЂ№ РЎвЂљР С•Р В»РЎРЉР С”Р С• Р СњР С‘Р Т‘Р ВµРЎР‚Р В»Р В°Р Р…Р Т‘РЎвЂ№ (РЎвЂЎР ВµРЎР‚Р ВµР В· Р СР С•РЎРѓР С”Р С•Р Р†РЎРѓР С”Р С‘Р в„– Р С”Р В°РЎРѓР С”Р В°Р Т‘) Р С‘ Р РЋР РЃР С’.",
-               "version_code":  28,
-               "version":  "2.2.6",
+               "changelog":  "v2.2.7: исправлен прямой обход российских сервисов и VK (все домены .ru/.рф/.su, vk.ru, userapi.com, vkuservideo.net, mycdn.me + подсети VK в AmneziaWG).",
+               "version_code":  29,
+               "version":  "2.2.7",
                "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker_Setup.exe",
                "github_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker_Setup.exe",
-               "file_size":  72786432,
-               "sha256":  "d6041ff65933c73c57b144801eca962f159d7bca9e67ce47f5439072b3f99235",
+               "file_size":  72786944,
+               "sha256":  "1dae190e3a6b50daeb85f163d3de66e1489a5c370d7bfe960451d48aa5ce6a2f",
                "apk_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.24/Icebreaker_Setup.exe",
-               "version_name":  "2.2.6",
+               "version_name":  "2.2.7",
                "force_update":  true
            }
 }
