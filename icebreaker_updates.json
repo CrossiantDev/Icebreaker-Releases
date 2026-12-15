@@ -2,7 +2,7 @@
     "vpn":  {
                 "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker.apk",
                 "mandatory":  true,
-                "changelog":  "v1.5.26: исправлено зависание в «Подключение» при смене сети Wi-Fi/LTE, проверка NET_CAPABILITY_VALIDATED, мгновенный сброс кэша обхода РФ-доменов и точные статусы обновлений.",
+                "changelog":  "v1.5.26: РёСЃРїСЂР°РІР»РµРЅРѕ Р·Р°РІРёСЃР°РЅРёРµ РІ В«РџРѕРґРєР»СЋС‡РµРЅРёРµВ» РїСЂРё СЃРјРµРЅРµ СЃРµС‚Рё Wi-Fi/LTE, РїСЂРѕРІРµСЂРєР° NET_CAPABILITY_VALIDATED, РјРіРЅРѕРІРµРЅРЅС‹Р№ СЃР±СЂРѕСЃ РєСЌС€Р° РѕР±С…РѕРґР° Р Р¤-РґРѕРјРµРЅРѕРІ Рё С‚РѕС‡РЅС‹Рµ СЃС‚Р°С‚СѓСЃС‹ РѕР±РЅРѕРІР»РµРЅРёР№.",
                 "version_code":  60,
                 "version":  "1.5.26",
                 "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker.apk",
@@ -16,15 +16,15 @@
     "pc":  {
                "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker_Setup.exe",
                "mandatory":  true,
-               "changelog":  "v2.2.8: честное подтверждение остановки туннеля, единый учёт и очистка системных маршрутов РФ/VK при отключении, обновлении на лету и выходе.",
-               "version_code":  30,
-               "version":  "2.2.8",
+               "changelog":  "v2.2.9: принудительный перевод старых кэшированных конфигов США (45.138.24.41 / 31.44.4.16) на московский каскад (82.115.222.184:40476/40466) для AmneziaWG.",
+               "version_code":  31,
+               "version":  "2.2.9",
                "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker_Setup.exe",
                "github_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker_Setup.exe",
                "file_size":  72786944,
-               "sha256":  "9c3414fa767225b7f8ee276c112119e39977adeca87411ade1d2b75ad34bd8ac",
+               "sha256":  "210e915bea118357e99f9e1daf84b1d8086bd0a24b89d8c75a565c2250c28c6b",
                "apk_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker_Setup.exe",
-               "version_name":  "2.2.8",
+               "version_name":  "2.2.9",
                "force_update":  true
            }
 }
