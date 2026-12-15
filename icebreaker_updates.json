@@ -1,30 +1,30 @@
 {
-    "vpn":  {
-                "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker.apk",
-                "mandatory":  true,
-                "changelog":  "v1.5.26: РёСЃРїСЂР°РІР»РµРЅРѕ Р·Р°РІРёСЃР°РЅРёРµ РІ В«РџРѕРґРєР»СЋС‡РµРЅРёРµВ» РїСЂРё СЃРјРµРЅРµ СЃРµС‚Рё Wi-Fi/LTE, РїСЂРѕРІРµСЂРєР° NET_CAPABILITY_VALIDATED, РјРіРЅРѕРІРµРЅРЅС‹Р№ СЃР±СЂРѕСЃ РєСЌС€Р° РѕР±С…РѕРґР° Р Р¤-РґРѕРјРµРЅРѕРІ Рё С‚РѕС‡РЅС‹Рµ СЃС‚Р°С‚СѓСЃС‹ РѕР±РЅРѕРІР»РµРЅРёР№.",
-                "version_code":  60,
-                "version":  "1.5.26",
-                "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker.apk",
-                "github_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker.apk",
-                "file_size":  23166700,
-                "sha256":  "e70ee088e784988660d5e6a2ff72145f5867b6eb952e5c7cded764719ba400ad",
-                "apk_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker.apk",
-                "version_name":  "1.5.26",
-                "force_update":  true
-            },
-    "pc":  {
-               "url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker_Setup.exe",
-               "mandatory":  true,
-               "changelog":  "v2.2.9: принудительный перевод старых кэшированных конфигов США (45.138.24.41 / 31.44.4.16) на московский каскад (82.115.222.184:40476/40466) для AmneziaWG.",
-               "version_code":  31,
-               "version":  "2.2.9",
-               "mirror_url":  "https://cdn.staticedge.party/apk/Icebreaker_Setup.exe",
-               "github_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker_Setup.exe",
-               "file_size":  72786944,
-               "sha256":  "210e915bea118357e99f9e1daf84b1d8086bd0a24b89d8c75a565c2250c28c6b",
-               "apk_url":  "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.26/Icebreaker_Setup.exe",
-               "version_name":  "2.2.9",
-               "force_update":  true
-           }
+  "vpn": {
+    "version": "1.5.27",
+    "version_code": 61,
+    "version_name": "1.5.27",
+    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.27/Icebreaker.apk",
+    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.27/Icebreaker.apk",
+    "sha256": "27bcfe5c5be3506bd2b55c267b7eecdec9c9f3518a3c7d55dc5e3ce6f391f697",
+    "file_size": 23172122,
+    "mandatory": true,
+    "force_update": true,
+    "changelog": "v1.5.27: исправлены гонки при смене сетей и отмене подключения, кэш обхода РФ-доменов, таймаут чтения WebView и переключение профилей.",
+    "mirror_url": "https://cdn.staticedge.party/apk/Icebreaker.apk",
+    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.27/Icebreaker.apk"
+  },
+  "pc": {
+    "version": "2.2.10",
+    "version_code": 32,
+    "version_name": "2.2.10",
+    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.27/Icebreaker_Setup.exe",
+    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.27/Icebreaker_Setup.exe",
+    "sha256": "32276a586b29237803331ae19549ff54bc86e82de33e209664c7910aabc09ce8",
+    "file_size": 72787456,
+    "mandatory": true,
+    "force_update": true,
+    "changelog": "v2.2.10: изолированный кэш профилей US/HY2, очистка маршрутов при смене протокола, защита от убийства чужих sing-box, расширенный AI Kill-Switch и безопасный установщик (сохраняет split_rules.json).",
+    "mirror_url": "https://cdn.staticedge.party/apk/Icebreaker_Setup.exe",
+    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.27/Icebreaker_Setup.exe"
+  }
 }
