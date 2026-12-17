@@ -1,17 +1,17 @@
 {
   "vpn": {
-    "version": "1.5.27",
-    "version_code": 61,
-    "version_name": "1.5.27",
-    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.27/Icebreaker.apk",
-    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.27/Icebreaker.apk",
-    "sha256": "27bcfe5c5be3506bd2b55c267b7eecdec9c9f3518a3c7d55dc5e3ce6f391f697",
-    "file_size": 23172122,
+    "version": "1.5.28",
+    "version_code": 62,
+    "version_name": "1.5.28",
+    "url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.28/Icebreaker.apk",
+    "apk_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.28/Icebreaker.apk",
+    "sha256": "791faac496c3fd332226c72e7edcbbe41d3af4eed39e321c8fc5923a5e56dba6",
+    "file_size": 23180437,
     "mandatory": true,
     "force_update": true,
-    "changelog": "v1.5.27: исправлены гонки при смене сетей и отмене подключения, кэш обхода РФ-доменов, таймаут чтения WebView и переключение профилей.",
-    "mirror_url": "https://cdn.staticedge.party/apk/Icebreaker.apk",
-    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.27/Icebreaker.apk"
+    "changelog": "v1.5.28: ускорено подключение VPN — список установленных приложений проверяется за один проход, результаты определения банков кэшируются без хранения названий. Профили, ключи, выбор США и маршрутизация сохранены.",
+    "mirror_url": "https://cdn.staticedge.party/apk/Icebreaker.apk?v=1.5.28",
+    "github_url": "https://github.com/CrossiantDev/Icebreaker-Releases/releases/download/v1.5.28/Icebreaker.apk"
   },
   "pc": {
     "version": "2.2.10",
